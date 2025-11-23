@@ -1,0 +1,238 @@
+*
+{
+    margin: 0px; /* property-name: property-value; */
+    padding: 0px;
+}
+
+.garf{
+     position: absolute;
+    top: 150px;
+    left: 13px;
+}
+#div1 {
+  border-radius: 25px;
+  background-color: #ffd151;
+  padding: 90px; 
+  width: 800px;
+  height: 200px;  
+  position:absolute;
+  top: 20%;
+  right: 13%;
+}
+
+#div2 {
+  border-radius: 25px;
+  background-color: #ffea75;
+  padding: 20px; 
+  width: 600px;
+  height: 260px;  
+  position:absolute;
+  top:30px;
+  left: 300px;
+}
+
+#div3 { 
+  border-radius: 15px;
+  background-color: #ffea75;
+  padding: 20px; 
+  width: 200px;
+  height: 25px;  
+  position:absolute;
+  top:30px;
+  left: 35px;
+}
+#div4 { /*border3*/
+  border-radius: 15px;
+  background-color: #f3ff88;
+  padding: 20px; 
+  width: 200px;
+  height: 30px;  
+  position:absolute;
+  bottom: 205px;
+  left: 35px;
+}
+
+#div5 { /*border4*/
+  border-radius: 15px;
+  background-color: #b4e3ff;
+  padding: 20px; 
+  width: 200px;
+  height: 25px;  
+  position:absolute;
+  top:185px;
+  left: 35px;
+}
+
+#div6 { /*border4*/
+  border-radius: 15px;
+  background-color: #7ba9ff;
+  padding: 20px; 
+  width: 200px;
+  height: 25px;  
+  position:absolute;
+  top:260px;
+  left: 35px;
+}
+
+
+#div0 {
+  border-radius: 25px;
+  background-color: #f3ff88;
+  padding: 20px; 
+  width: 600px;
+  height: 260px;  
+  position:absolute;
+  top:30px;
+  left: 300px;
+}
+
+#div8 {
+  border-radius: 25px;
+  background-color: #b4e3ff;
+  padding: 20px; 
+  width: 600px;
+  height: 260px;  
+  position:absolute;
+  top:30px;
+  left: 300px;
+}
+
+#div9 {
+  border-radius: 25px;
+  background-color: #7ba9ff;
+  padding: 20px; 
+  width: 600px;
+  height: 260px;  
+  position:absolute;
+  top:30px;
+  left: 300px;
+}
+
+header{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+
+    background-image: url(https://i.pinimg.com/1200x/44/6f/6d/446f6dad76f008ac9226fe77890c1e52.jpg);
+    background-repeat: repeat;
+    background-size:auto;
+    opacity: 0.8;
+    
+    padding: 20px 30px;
+
+
+    position: sticky;
+    top:0;
+}
+
+header .Title{
+    text-align: center;
+    color: #3e6bff;
+    font: 30px "Times New Roman";
+    font-weight:600;
+}
+
+
+.socials .socials-img{ /*github link*/
+    
+    position: absolute;
+    top: 10px;
+    right: 7px;
+}
+
+a:link{
+    text-decoration: none;
+}
+
+a:visited{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+
+.content{  /*garfield background*/
+    width: 55.8%;
+    background-image: url(https://i.pinimg.com/736x/aa/c4/93/aac493221c917b2181974d41bb3254a1.jpg); 
+    background-position: center;
+    background-repeat: repeat;
+    background-size: auto;
+    padding: 300px;
+    
+}
+
+.list-aboutme{ /*bullet point list*/
+    list-style-type: circle;
+    padding-left: 3px;
+}
+
+.working-garf{
+    position:absolute;
+    right: 10px;
+}
+footer{ /*Bottom: Copyright cs 1101*/
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    color: #3f7ca0;
+    background-color:  #ffeaa3;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+/*PROJECT TABLE*/
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #bbae00;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(uneven) {
+  background-color: #ffffff;
+}
+
+
+/*contact me box*/
+
+.contact-info form{
+    width: fit-content;
+    margin: auto;
+    text-align: right;
+    padding: 5px;
+}
+
+.contact-info legend{
+    text-align: center;
+}
+.contact-info fieldset{
+    padding: 3px;
+}
+
+.contact-info label{
+    display: inline-block;
+    vertical-align: top;
+    width: 75px;
+}
+
+.contact-info input, .contact-info textarea{ 
+    margin-bottom: 5px;
+    width: 500px;
+    padding: 5px;
+    border: 1px solid #6bbfd4;
+    border-radius: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+
+}
